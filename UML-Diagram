@@ -1,0 +1,38 @@
+Rett
+
+ - navn: String
+ - type: String
+ - pris: double
+ - oppskrift: String
+
+ + Rett(navn: String, type: String, pris: double, oppskrift: String)
+ + getNavn(): String
+ + getType(): String
+ + getPris(): double
+ + getOppskrift(): String
+ + toString(): String
+
+Meny
+
+ - retter: Rett[]
+ - antall: int
+
+ + Meny(maksRetter: int)
+ + leggTilRett(rett: Rett): void
+ + totalPris(): double
+ + toString(): String
+
+MenyRegister
+
+ - retter: Rett[]
+ - menyer: Meny[]
+ - antallRetter: int
+ - antallMenyer: int
+
+ + MenyRegister(maksRetter: int, maksMenyer: int)
+ + registrerRett(rett: Rett): void
+ + finnRett(navn: String): Rett
+ + finnRetterAvType(type: String): Rett[]
+ + registrerMeny(meny: Meny): void
+ + finnMenyerInnenforPris(minPris: double, maxPris: double): Meny[]
+ + toString(): String

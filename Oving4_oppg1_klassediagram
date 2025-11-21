@@ -1,0 +1,8 @@
+Valuta
+________________
+- navn: String
+- kurs: double
+________________
++ Valuta(navn: String, kurs: double)
++ tilNOK(beløp: double): double
++ fraNOK(beløp: double):double

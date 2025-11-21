@@ -1,0 +1,41 @@
++---------------------------+
+|          Eiendom          |
++---------------------------+
+| - kommunenr: int          |
+| - kommunenavn: String     |
+| - gnr: int                |
+| - bnr: int                |
+| - bruksnavn: String       |
+| - areal: double           |
+| - eier: String            |
++---------------------------+
+| + Eiendom(...)            |
+| + getKommunenr(): int     |
+| + getGnr(): int           |
+| + getBnr(): int           |
+| + getBruksnavn(): String  |
+| + getAreal(): double      |
+| + getEier(): String       |
+| + toString(): String      |
++---------------------------+
+
++---------------------------+
+|      EiendomRegister      |
++---------------------------+
+| - eiendommer: Eiendom[]   |
+| - antall: int             |
++---------------------------+
+| + EiendomRegister(maks: int) |
+| + registrerEiendom(e: Eiendom): void |
+| + finnEiendom(kommunenr: int, gnr: int, bnr: int): Eiendom |
+| + skrivUtAlle(): void      |
+| + gjennomsnittAreal(): double |
++---------------------------+
+
++---------------------------+
+|        Hovedprogram       |
++---------------------------+
+| - register: EiendomRegister |
++---------------------------+
+| + main(args: String[]): void |
++---------------------------+
